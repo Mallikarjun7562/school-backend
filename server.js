@@ -9,8 +9,6 @@ dotenv.config();
 
 const app = express();
 
-const studentRoutes = require("./routes/studentRoutes");
-app.use("/api/students", studentRoutes);
 
 // Middleware
 app.use(express.json());
@@ -26,5 +24,9 @@ const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
+
+
+const studentRoutes = require("./routes/studentRoutes");
+app.use("/api/students", studentRoutes);
 
 
