@@ -17,4 +17,4 @@ const StudentSchema=new Schema({
     updated_at:{type:"Date",default:Date.now}
 })
 
-exports.Student=mongoose.model("Student",StudentSchema)
+module.exports=mongoose.model("Student",StudentSchema)  
