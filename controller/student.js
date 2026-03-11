@@ -3,6 +3,7 @@ const Student=require("../models/students")
 const addStudent=async(req,res)=>{
     try {
         const {name,DOB,father_name,mother_name,section,class:studentClass,phone,address,pen_no}=req.body
+        console.log("Request body:", req.body); // Debugging log
         if(!name || !DOB || !studentClass){
             return res.status(400).json({message:"Name, DOB and Class are required"})
         }   
